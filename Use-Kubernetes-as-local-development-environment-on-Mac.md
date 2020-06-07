@@ -1,4 +1,3 @@
-## Use Kubernetes as local development environment on Mac
 ### Step1 Enable Kubernetes
 #### 1.1 Download Docker Desktop for Mac at here: 
 https://hub.docker.com/editions/community/docker-ce-desktop-mac/
